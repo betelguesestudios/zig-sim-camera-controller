@@ -49,3 +49,7 @@ change your ip to this
 
 # Recording
 If you want to record, press space to start the animation, make sure Start has been pressed in the addon, and the keyframes won't show up until you've pressed space again to stop the animation and if you want to play back the animation make sure you've pressed the Stop button in the addon so it doesn't record over itself
+
+# Issues
+
+If you have any issues feel free to make a [github issue](https://github.com/betelguesestudios/zig-sim-camera-controller/issues)
