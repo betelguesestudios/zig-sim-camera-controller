@@ -6,7 +6,7 @@ This add-on for blender can get the data from ZIG SIM and make an object (or mos
 
 # How do I install it? 
 - Grab ZIG SIM (not the pro version) from [the app store (iOS 13.0 or later)](https://apps.apple.com/us/app/zig-sim/id1112909974) or [the play store (Android 5.0 (Lollipop, API 21) or higher)](https://play.google.com/store/apps/details?id=com.onetoten.app.zig_sim&hl=en_IE)
-- Download [blender](https://blender.org) minimum 2.93 LTS (not optimized for newer versions, although it may work)
+- Download [blender](https://blender.org) with any version but not below 2.93 LTS
 - Download this [addon as a ZIP](https://github.com/betelguesestudios/zig-sim-camera-controller/archive/refs/heads/main.zip)
 - In blender, open a new project (or an existing one)
 - Press Edit > Preferences
