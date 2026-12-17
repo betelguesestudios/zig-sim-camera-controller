@@ -1,6 +1,8 @@
 # zig-sim-camera-controller
 A camera controller for blender that uses ZIG SIM, an app for Android and IOS devices. 
 
+<img width="150" height="112" alt="VID_20261217_163119_485-ezgif com-video-to-gif-converter(1)" src="https://github.com/user-attachments/assets/2b492699-2391-471a-8cff-35e8c8b14f0b" />
+
 # What is this?
 This add-on for blender can get the data from ZIG SIM and make an object (or most commonly) the camera. It can work on many older devices including an iphone 6s which I used for testing the add-on.
 
