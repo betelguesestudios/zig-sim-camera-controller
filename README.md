@@ -39,7 +39,7 @@ This add-on for blender can get the data from ZIG SIM and make an object (or mos
 - Now go to the Setting menu
 - Make your settings like mine except change the IP address to the one in the ZIG SIM camera addon
 
-<img width="750" height="1334" alt="IMG_0160" src="https://github.com/user-attachments/assets/6fbca83d-7b96-4bbc-b499-cfbce341b74d" />
+<img width="375" height="667" alt="IMG_0160" src="https://github.com/user-attachments/assets/6fbca83d-7b96-4bbc-b499-cfbce341b74d" />
 
 change your ip to this
 
