@@ -8,7 +8,7 @@ This add-on for blender can get the data from ZIG SIM and make an object (or mos
 
 # How do I install it? 
 - Grab ZIG SIM (not the pro version) from [the app store (iOS 13.0 or later)](https://apps.apple.com/us/app/zig-sim/id1112909974) or [the play store (Android 5.0 (Lollipop, API 21) or higher)](https://play.google.com/store/apps/details?id=com.onetoten.app.zig_sim&hl=en_IE)
-- Download [blender](https://blender.org) with any version but not below 2.93 LTS
+- Download [blender](https://blender.org) with hopefully any version but not below 2.93 LTS
 - Download this [addon as a ZIP](https://github.com/betelguesestudios/zig-sim-camera-controller/archive/refs/heads/main.zip)
 - In blender, open a new project (or an existing one)
 - Press Edit > Preferences
@@ -52,6 +52,13 @@ change your ip to this
 # Recording
 If you want to record, press space to start the animation, make sure Start has been pressed in the addon, and the keyframes won't show up until you've pressed space again to stop the animation and if you want to play back the animation make sure you've pressed the Stop button in the addon so it doesn't record over itself
 
+# Movement
+The "Move with acceleration" feature is still really buggy and I cannot figure out how to make it work. If anyone has any ideas, please let me know in an issue or make a pull request. I think I might have to add the acceleration on instead of setting it. idk
+
 # Issues
 
 If you have any issues feel free to make a [github issue](https://github.com/betelguesestudios/zig-sim-camera-controller/issues)
+
+# Pull Requests
+
+Please please please pretty please contribute to this code by making a [pull request](https://github.com/betelguesestudios/zig-sim-camera-controller/pulls)
